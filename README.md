@@ -61,6 +61,10 @@ python login.py
 
 This project was developed as a learning project to practise Python programming, database management, GUI development, and report generation.
 
+## Application Screenshot
+
+![Student Management Dashboard](dashboard.png)
+
 ## Developer
 
 Rajnandan Patil
